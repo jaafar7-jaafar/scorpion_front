@@ -20,6 +20,7 @@ import AdminSeatsPage from './pages/admin/AdminSeatsPage';
 import RentalGuidePage from './pages/RentalGuidePage';
 import ContactPage from './pages/ContactPage';
 import ThingsToDoPage from './pages/ThingsToDoPage';
+import SecretBeachPage from './pages/SecretBeachPage';
 import TermsPage from './pages/TermsPage';
 import PrivacyPage from './pages/PrivacyPage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -59,6 +60,7 @@ function App({ Router = BrowserRouter, routerProps = {} }) {
           <Route path="/about" element={<PublicLayout onBookNow={() => openBooking()}><AboutPage onBookNow={openBooking} /></PublicLayout>} />
           <Route path="/san-pedro-golf-cart-rental-guide" element={<PublicLayout onBookNow={() => openBooking()}><RentalGuidePage onBookNow={openBooking} /></PublicLayout>} />
           <Route path="/things-to-do-in-san-pedro-by-golf-cart" element={<PublicLayout onBookNow={() => openBooking()}><ThingsToDoPage onBookNow={openBooking} /></PublicLayout>} />
+          <Route path="/secret-beach-belize-by-golf-cart" element={<PublicLayout onBookNow={() => openBooking()}><SecretBeachPage onBookNow={openBooking} /></PublicLayout>} />
           <Route path="/rental-terms" element={<PublicLayout onBookNow={() => openBooking()}><TermsPage /></PublicLayout>} />
           <Route path="/privacy" element={<PublicLayout onBookNow={() => openBooking()}><PrivacyPage /></PublicLayout>} />
           <Route path="/contact" element={<PublicLayout onBookNow={() => openBooking()}><ContactPage onBookNow={openBooking} /></PublicLayout>} />

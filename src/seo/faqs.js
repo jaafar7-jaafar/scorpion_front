@@ -67,10 +67,33 @@ export const GUIDE_FAQS = [
   },
 ];
 
+export const SECRET_BEACH_FAQS = [
+  {
+    q: 'How long does it take to drive a golf cart from San Pedro to Secret Beach?',
+    a: 'About 30 to 45 minutes from central San Pedro, a distance of roughly 7 miles (11 km). Allow more time after heavy rain, when the unpaved section is slower.',
+  },
+  {
+    q: 'Is the road to Secret Beach paved?',
+    a: 'The main road north from San Pedro is paved. The last stretch west across the island to Secret Beach is an unpaved road with potholes that get worse after rain, so drive slowly.',
+  },
+  {
+    q: 'Can I drive back from Secret Beach after dark?',
+    a: 'The Secret Beach road has no street lighting, so we recommend leaving the beach at least an hour before sunset and driving back in daylight.',
+  },
+  {
+    q: 'Which golf cart is best for a Secret Beach trip?',
+    a: 'Both work. A 4-seater (from $35/day) suits couples and small families, and a 6-seater (from $65/day) keeps a larger group together with room for coolers and beach bags.',
+  },
+  {
+    q: 'Do I need to pick up the golf cart before driving to Secret Beach?',
+    a: 'No. Scorpion delivers your golf cart free to your hotel, resort, or Airbnb in San Pedro, so you can drive to Secret Beach straight from where you are staying.',
+  },
+];
+
 export const EXPLORE_FAQS = [
   {
     q: 'Can you drive a golf cart to Secret Beach on Ambergris Caye?',
-    a: 'Many visitors drive a golf cart to Secret Beach on the west side of Ambergris Caye, north of San Pedro town. The road can be rough and conditions change with the weather, so allow plenty of time and ask our team about current conditions before you go.',
+    a: 'Many visitors drive a golf cart to Secret Beach on the west side of Ambergris Caye, north of San Pedro town. The drive takes about 30 to 45 minutes and the last stretch is unpaved, so allow plenty of time and ask our team about current conditions before you go.',
   },
   {
     q: 'Can I drive a golf cart to snorkeling tours like Hol Chan Marine Reserve?',

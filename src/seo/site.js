@@ -1,4 +1,4 @@
-import { HOME_FAQS, FLEET_FAQS, GUIDE_FAQS, EXPLORE_FAQS } from './faqs';
+import { HOME_FAQS, FLEET_FAQS, GUIDE_FAQS, EXPLORE_FAQS, SECRET_BEACH_FAQS } from './faqs';
 
 export const SITE_URL = 'https://www.scorpiongolfcarts.com';
 export const BUSINESS_NAME = 'Scorpion Golf Cart Rental';
@@ -23,30 +23,37 @@ export const SOCIAL_PROFILES = [
 // One source for page metadata, the sitemap, build-time rendering, and schema.
 export const SEO_PAGES = {
   '/': {
-    title: 'Golf Cart Rental San Pedro, Belize | Scorpion Golf Carts',
-    description: 'Golf cart rental in San Pedro, Ambergris Caye. 4-seaters from $35/day and 6-seaters from $65/day, with free delivery to your hotel or Airbnb. Book online or on WhatsApp.',
-    name: 'Golf Cart Rental San Pedro, Belize',
+    title: 'Golf Cart Rental San Pedro & Ambergris Caye, Belize | $35/Day',
+    description: 'Golf cart rental in San Pedro, Ambergris Caye, Belize. 4-seaters from $35/day, 6-seaters from $65/day, free delivery to your hotel or Airbnb. Open 24/7.',
+    name: 'Golf Cart Rental San Pedro & Ambergris Caye, Belize',
     faqs: HOME_FAQS,
   },
   '/cars': {
-    title: '4 & 6-Seater Golf Cart Rentals in San Pedro | Scorpion',
-    description: 'Compare 4-seater and 6-seater golf carts for rent in San Pedro, Belize. See rates, what is included, and request availability with delivery to your accommodation.',
-    name: 'Golf Cart Rentals',
+    title: 'Golf Cart Rental Rates San Pedro, Belize | 4 & 6-Seaters',
+    description: 'Golf cart rental rates on Ambergris Caye: 4-seaters from $35/day and 6-seaters from $65/day in San Pedro, Belize. Free hotel delivery and 24-hour free cancellation.',
+    name: 'Golf Cart Rental Rates',
     faqs: FLEET_FAQS,
   },
   '/san-pedro-golf-cart-rental-guide': {
-    title: 'San Pedro Golf Cart Rental Guide (Ambergris Caye) | Scorpion',
+    title: 'Golf Cart Rental Guide: San Pedro & Ambergris Caye, Belize',
     description: 'How to rent a golf cart in San Pedro, Belize: choosing seating, comparing quotes, hotel and airstrip pickup, what to bring, and driving tips for Ambergris Caye.',
     name: 'San Pedro Golf Cart Rental Guide',
     article: true,
     faqs: GUIDE_FAQS,
   },
   '/things-to-do-in-san-pedro-by-golf-cart': {
-    title: 'Things to Do in San Pedro by Golf Cart | Ambergris Caye Guide',
+    title: 'Things to Do on Ambergris Caye by Golf Cart | San Pedro Guide',
     description: 'Where to go on Ambergris Caye by golf cart: San Pedro town, Boca del Rio, Secret Beach, the north and south of the island, tour docks, and practical driving tips.',
     name: 'Things to Do in San Pedro by Golf Cart',
     article: true,
     faqs: EXPLORE_FAQS,
+  },
+  '/secret-beach-belize-by-golf-cart': {
+    title: 'How to Get to Secret Beach, Belize by Golf Cart | Ambergris Caye',
+    description: 'Drive a golf cart from San Pedro to Secret Beach on Ambergris Caye: the route, drive time, road conditions, what to bring, and how to get back before dark.',
+    name: 'Secret Beach by Golf Cart',
+    article: true,
+    faqs: SECRET_BEACH_FAQS,
   },
   '/about': {
     title: 'About Scorpion Golf Cart Rental | San Pedro, Belize',
@@ -90,9 +97,13 @@ function businessNode() {
     // Same point as the verified Google Business Profile pin, so the site and profile match.
     geo: { '@type': 'GeoCoordinates', latitude: 17.9211527, longitude: -87.961338 },
     hasMap: GOOGLE_MAPS_URL,
+    priceRange: 'From US$35 per day',
+    currenciesAccepted: 'USD, BZD',
     areaServed: [
       { '@type': 'City', name: 'San Pedro, Belize' },
       { '@type': 'Place', name: 'Ambergris Caye, Belize' },
+      { '@type': 'Place', name: 'Secret Beach, Ambergris Caye' },
+      { '@type': 'Place', name: 'North Ambergris Caye' },
     ],
     openingHoursSpecification: [{
       '@type': 'OpeningHoursSpecification',
@@ -104,11 +115,12 @@ function businessNode() {
       areaServed: 'BZ', availableLanguage: ['English'],
     }],
     paymentAccepted: 'Cash, Credit Card, Debit Card',
-    knowsAbout: ['Golf cart rental', 'San Pedro, Belize', 'Ambergris Caye'],
+    knowsAbout: ['Golf cart rental', 'San Pedro, Belize', 'Ambergris Caye', 'Secret Beach, Belize'],
     hasOfferCatalog: {
       '@type': 'OfferCatalog', name: 'Golf cart rentals',
-      itemListElement: ['4-seater golf cart rental', '6-seater golf cart rental'].map(name => ({
+      itemListElement: [['4-seater golf cart rental', 35], ['6-seater golf cart rental', 65]].map(([name, price]) => ({
         '@type': 'Offer',
+        priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'USD', unitText: 'DAY', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'DAY' } },
         itemOffered: { '@type': 'Service', name, areaServed: { '@type': 'Place', name: 'San Pedro, Ambergris Caye, Belize' }, provider: { '@id': BUSINESS_ID } },
       })),
     },

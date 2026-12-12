@@ -18,6 +18,7 @@ const RENTAL_INFO = {
     fleet_and_rates: `${SITE_URL}/cars`,
     rental_guide: `${SITE_URL}/san-pedro-golf-cart-rental-guide`,
     things_to_do: `${SITE_URL}/things-to-do-in-san-pedro-by-golf-cart`,
+    secret_beach_by_golf_cart: `${SITE_URL}/secret-beach-belize-by-golf-cart`,
     rental_terms: `${SITE_URL}/rental-terms`,
     contact: `${SITE_URL}/contact`,
   },

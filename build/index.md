@@ -1,12 +1,12 @@
-# Golf Cart Rental in San Pedro, Belize
+# Golf Cart Rental in San Pedro, Ambergris Caye
 
 Source: https://www.scorpiongolfcarts.com/
 
-> Golf cart rental in San Pedro, Ambergris Caye. 4-seaters from $35/day and 6-seaters from $65/day, with free delivery to your hotel or Airbnb. Book online or on WhatsApp.
+> Golf cart rental in San Pedro, Ambergris Caye, Belize. 4-seaters from $35/day, 6-seaters from $65/day, free delivery to your hotel or Airbnb. Open 24/7.
 
 San Pedro · Ambergris Caye · Belize
 
-Explore Ambergris Caye at your own pace. Choose a 4 or 6-seater golf cart and get free delivery to your hotel, resort, or Airbnb.
+Explore Ambergris Caye, Belize at your own pace. Choose a 4 or 6-seater golf cart and get free delivery to your hotel, resort, or Airbnb.
 
 4-seater **from $35/day** 6-seater **from $65/day**
 
@@ -144,7 +144,7 @@ The heart of Ambergris Caye, with restaurants, shops, bars, grocery stores, and 
 
 ## San Pedro golf cart guides
 
-[Rental guide How to rent a golf cart in San Pedro Choosing seating, comparing quotes, hotel and airstrip pickup, what to bring, and driving tips. Read the guide](https://www.scorpiongolfcarts.com/san-pedro-golf-cart-rental-guide) [Explore Things to do in San Pedro by golf cart Secret Beach, Boca del Rio, the north and south of the island, tour docks, and day-trip tips. Read the guide](https://www.scorpiongolfcarts.com/things-to-do-in-san-pedro-by-golf-cart)
+[Rental guide How to rent a golf cart in San Pedro Choosing seating, comparing quotes, hotel and airstrip pickup, what to bring, and driving tips. Read the guide](https://www.scorpiongolfcarts.com/san-pedro-golf-cart-rental-guide) [Explore Things to do in San Pedro by golf cart Secret Beach, Boca del Rio, the north and south of the island, tour docks, and day-trip tips. Read the guide](https://www.scorpiongolfcarts.com/things-to-do-in-san-pedro-by-golf-cart) [Day trip How to get to Secret Beach by golf cart The route from San Pedro, drive time, road conditions, and what to bring for a day on the lagoon side. Read the guide](https://www.scorpiongolfcarts.com/secret-beach-belize-by-golf-cart)
 
 ## Golf cart rental FAQ
 

@@ -1,8 +1,8 @@
-# Golf Cart Rentals in San Pedro
+# Golf Cart Rental Rates in San Pedro
 
 Source: https://www.scorpiongolfcarts.com/cars
 
-> Compare 4-seater and 6-seater golf carts for rent in San Pedro, Belize. See rates, what is included, and request availability with delivery to your accommodation.
+> Golf cart rental rates on Ambergris Caye: 4-seaters from $35/day and 6-seaters from $65/day in San Pedro, Belize. Free hotel delivery and 24-hour free cancellation.
 
 Find a golf cart for your stay on Ambergris Caye. Compare seating for your group, then request availability and a quote for your travel dates, with delivery to your hotel, resort, or Airbnb.
 

@@ -5,6 +5,7 @@ const LINKS = [
   ['/cars', 'Golf carts & rates'],
   ['/san-pedro-golf-cart-rental-guide', 'San Pedro rental guide'],
   ['/things-to-do-in-san-pedro-by-golf-cart', 'Things to do by golf cart'],
+  ['/secret-beach-belize-by-golf-cart', 'Secret Beach by golf cart'],
   ['/contact', 'Contact & booking'],
 ];
 

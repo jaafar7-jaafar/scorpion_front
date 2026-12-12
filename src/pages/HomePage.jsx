@@ -45,6 +45,7 @@ const STEPS = [
 const GUIDES = [
   { to: '/san-pedro-golf-cart-rental-guide', tag: 'Rental guide', title: 'How to rent a golf cart in San Pedro', text: 'Choosing seating, comparing quotes, hotel and airstrip pickup, what to bring, and driving tips.' },
   { to: '/things-to-do-in-san-pedro-by-golf-cart', tag: 'Explore', title: 'Things to do in San Pedro by golf cart', text: 'Secret Beach, Boca del Rio, the north and south of the island, tour docks, and day-trip tips.' },
+  { to: '/secret-beach-belize-by-golf-cart', tag: 'Day trip', title: 'How to get to Secret Beach by golf cart', text: 'The route from San Pedro, drive time, road conditions, and what to bring for a day on the lagoon side.' },
 ];
 
 function SectionHeader({ eyebrow, title, lead, action }) {
@@ -89,10 +90,10 @@ export default function HomePage({ onBookNow }) {
                     <path d="M3 11c55-7 120-9 180-6 40 2 78 5 114 1" stroke="#f2b544" strokeWidth="6" strokeLinecap="round" />
                   </svg>
                 </span>,
-              </span>{' '}Belize
+              </span>{' '}Ambergris Caye
             </h1>
             <p className="mt-5 max-w-xl text-lg md:text-xl leading-relaxed text-zinc-700">
-              Explore Ambergris Caye at your own pace. Choose a 4 or 6-seater golf cart and get free delivery to your hotel, resort, or Airbnb.
+              Explore Ambergris Caye, Belize at your own pace. Choose a 4 or 6-seater golf cart and get free delivery to your hotel, resort, or Airbnb.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               <span className="chip">4-seater <strong className="text-secondary">from $35/day</strong></span>

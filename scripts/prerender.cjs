@@ -58,6 +58,7 @@ const PAGE_SOURCES = {
   '/about': 'src/pages/AboutPage.jsx',
   '/san-pedro-golf-cart-rental-guide': 'src/pages/RentalGuidePage.jsx',
   '/things-to-do-in-san-pedro-by-golf-cart': 'src/pages/ThingsToDoPage.jsx',
+  '/secret-beach-belize-by-golf-cart': 'src/pages/SecretBeachPage.jsx',
   '/contact': 'src/pages/ContactPage.jsx',
   '/rental-terms': 'src/pages/TermsPage.jsx',
   '/privacy': 'src/pages/PrivacyPage.jsx',

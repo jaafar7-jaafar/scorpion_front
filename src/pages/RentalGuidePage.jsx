@@ -92,7 +92,7 @@ export default function RentalGuidePage({ onBookNow }) {
             <li>Do not leave valuables in the cart, and remove the key when you park.</li>
             <li>Ask our team about current road conditions and permitted routes before longer trips.</li>
           </ul>
-          <p>Looking for ideas? See our guide to <Link to="/things-to-do-in-san-pedro-by-golf-cart">things to do in San Pedro by golf cart</Link>.</p>
+          <p>Looking for ideas? See our guide to <Link to="/things-to-do-in-san-pedro-by-golf-cart">things to do in San Pedro by golf cart</Link>, or plan the island's favorite day trip with <Link to="/secret-beach-belize-by-golf-cart">how to get to Secret Beach by golf cart</Link>.</p>
         </section>
 
         <FaqList faqs={GUIDE_FAQS} title="San Pedro golf cart rental FAQ" id="guide-faq" />

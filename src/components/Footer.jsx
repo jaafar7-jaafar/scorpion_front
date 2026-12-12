@@ -6,7 +6,7 @@ import { ProfileLink, ReviewLink } from './GoogleLinks';
 
 const COLUMNS = [
   { title: 'Rentals', links: [['/cars', 'Golf carts & rates'], ['/contact', 'Delivery & booking'], ['/about', 'About Scorpion']] },
-  { title: 'Plan your trip', links: [['/san-pedro-golf-cart-rental-guide', 'San Pedro rental guide'], ['/things-to-do-in-san-pedro-by-golf-cart', 'Things to do by golf cart'], ['/', 'Golf cart rental San Pedro']] },
+  { title: 'Plan your trip', links: [['/san-pedro-golf-cart-rental-guide', 'San Pedro rental guide'], ['/things-to-do-in-san-pedro-by-golf-cart', 'Things to do by golf cart'], ['/secret-beach-belize-by-golf-cart', 'Secret Beach by golf cart'], ['/', 'Golf cart rental Ambergris Caye']] },
 ];
 
 export default function Footer() {

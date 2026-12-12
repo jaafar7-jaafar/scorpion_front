@@ -52,7 +52,7 @@ Snorkeling and diving trips to the Belize Barrier Reef, including Hol Chan Marin
 
 ## Plan a golf cart day trip
 
-- Start early for longer drives, such as Secret Beach or the north of the island.
+- Start early for longer drives, such as [Secret Beach (see our route guide)](https://www.scorpiongolfcarts.com/secret-beach-belize-by-golf-cart) or the north of the island.
 - Bring water, sunscreen, a hat, and cash for beach bars and small vendors.
 - Expect slower progress on unpaved roads, especially after rain.
 - Keep your phone charged and save our number, [+501 600-7672 on WhatsApp](https://wa.me/5016007672), in case you need help.
@@ -66,7 +66,7 @@ A 4-seater is easy to drive and park for couples and small groups. A 6-seater ke
 
 ### Can you drive a golf cart to Secret Beach on Ambergris Caye?
 
-Many visitors drive a golf cart to Secret Beach on the west side of Ambergris Caye, north of San Pedro town. The road can be rough and conditions change with the weather, so allow plenty of time and ask our team about current conditions before you go.
+Many visitors drive a golf cart to Secret Beach on the west side of Ambergris Caye, north of San Pedro town. The drive takes about 30 to 45 minutes and the last stretch is unpaved, so allow plenty of time and ask our team about current conditions before you go.
 
 ### Can I drive a golf cart to snorkeling tours like Hol Chan Marine Reserve?
 

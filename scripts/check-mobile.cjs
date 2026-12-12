@@ -11,7 +11,7 @@ const { spawn } = require('node:child_process');
 const BUILD = path.resolve(__dirname, '../build');
 const PORT = 5099;
 const DEBUG_PORT = 9399;
-const ROUTES = ['/', '/cars', '/san-pedro-golf-cart-rental-guide', '/things-to-do-in-san-pedro-by-golf-cart', '/about', '/contact', '/rental-terms', '/privacy', '/missing-page'];
+const ROUTES = ['/', '/cars', '/san-pedro-golf-cart-rental-guide', '/things-to-do-in-san-pedro-by-golf-cart', '/secret-beach-belize-by-golf-cart', '/about', '/contact', '/rental-terms', '/privacy', '/missing-page'];
 const WIDTHS = [360, 390];
 const CHROME = [
   process.env.CHROME_PATH,

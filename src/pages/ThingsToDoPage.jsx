@@ -52,7 +52,7 @@ export default function ThingsToDoPage({ onBookNow }) {
         <section id="day-trip">
           <h2>Plan a golf cart day trip</h2>
           <ul>
-            <li>Start early for longer drives, such as Secret Beach or the north of the island.</li>
+            <li>Start early for longer drives, such as <Link to="/secret-beach-belize-by-golf-cart">Secret Beach (see our route guide)</Link> or the north of the island.</li>
             <li>Bring water, sunscreen, a hat, and cash for beach bars and small vendors.</li>
             <li>Expect slower progress on unpaved roads, especially after rain.</li>
             <li>Keep your phone charged and save our number, <a href={WHATSAPP_URL}>+501 600-7672 on WhatsApp</a>, in case you need help.</li>

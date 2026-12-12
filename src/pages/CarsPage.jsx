@@ -53,9 +53,9 @@ export default function CarsPage({ onBookNow }) {
     <>
       <Seo />
       <PageHero
-        crumb="Golf Cart Rentals"
-        eyebrow="Our fleet"
-        title="Golf Cart Rentals in San Pedro"
+        crumb="Golf Cart Rental Rates"
+        eyebrow="Rates & fleet"
+        title="Golf Cart Rental Rates in San Pedro"
         lead="Find a golf cart for your stay on Ambergris Caye. Compare seating for your group, then request availability and a quote for your travel dates, with delivery to your hotel, resort, or Airbnb."
       >
         <div className="flex flex-wrap gap-2">

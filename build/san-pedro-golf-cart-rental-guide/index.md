@@ -54,7 +54,7 @@ Arriving by plane? Pickup at the San Pedro airstrip (SPR) can be arranged. Send 
 - Do not leave valuables in the cart, and remove the key when you park.
 - Ask our team about current road conditions and permitted routes before longer trips.
 
-Looking for ideas? See our guide to [things to do in San Pedro by golf cart](https://www.scorpiongolfcarts.com/things-to-do-in-san-pedro-by-golf-cart).
+Looking for ideas? See our guide to [things to do in San Pedro by golf cart](https://www.scorpiongolfcarts.com/things-to-do-in-san-pedro-by-golf-cart), or plan the island's favorite day trip with [how to get to Secret Beach by golf cart](https://www.scorpiongolfcarts.com/secret-beach-belize-by-golf-cart).
 
 ## San Pedro golf cart rental FAQ
 
