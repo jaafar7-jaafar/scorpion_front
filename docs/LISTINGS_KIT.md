@@ -11,6 +11,20 @@ For the owner of Scorpion Golf Cart Rental. Work top to bottom. Each step takes 
 | Hours | Open 24 hours, every day |
 | Prices | 4-seater from US$35/day, 6-seater from US$65/day |
 
+## Progress (updated 2026-12-13)
+
+| Platform | Status | Next step |
+|---|---|---|
+| Google Business Profile | Live, weekly posts started (Secret Beach post on Dec 13) | Keep adding real reviews and a post every week |
+| Google Search Console | All 9 pages indexed, including the Secret Beach guide | Compare rankings in early January |
+| Tripadvisor | Submitted Dec 13 (Gear Rentals + Self-Guided Tours & Rentals, San Pedro, open 24h) | Wait for Tripadvisor's email, claim the listing, then add the description, photos and prices |
+| AmbergrisCaye.com golf carts page | Email drafted to marty@ambergriscaye.com (in Gmail drafts) | Send the draft and compare their price |
+| San Pedro Sun | Email drafted to advertising@sanpedrosun.com (in Gmail drafts) | Send the draft |
+| Bing Places | Not started; no Microsoft account wanted | Use "Continue with Facebook" once a Facebook login exists |
+| Facebook Page | Not started | Needs the owner's Facebook login |
+| Apple Business Connect | Not started | Needs an Apple Account |
+| Viator / GetYourGuide | Not started; commission is a business decision | Decide whether to pay commission per booking |
+
 ## Why the site is not in the lists yet
 
 - **Google's top 10** for "golf cart rental San Pedro" belongs to companies that have been online for years. Hundreds of other websites, reviews and travel pages point to them. scorpiongolfcarts.com went live in late November 2026, and almost nothing on the internet mentions it yet.
