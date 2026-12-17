@@ -45,9 +45,10 @@ export function trackEvent(name, params = {}) {
 // Fires a Google Ads conversion. `label` is the per-action conversion label
 // from Google Ads (Conversions > the specific action > "Tag setup" snippet),
 // e.g. REACT_APP_GADS_CONVERSION_LABEL_WHATSAPP=AbC-D1234efGH.
-export function trackAdsConversion(label) {
+// `params` carries the optional value and currency from the same snippet.
+export function trackAdsConversion(label, params = {}) {
   if (!ADS_ID || !label) return;
   if (typeof window.gtag === 'function') {
-    window.gtag('event', 'conversion', { send_to: `${ADS_ID}/${label}` });
+    window.gtag('event', 'conversion', { send_to: `${ADS_ID}/${label}`, ...params });
   }
 }

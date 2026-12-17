@@ -68,7 +68,8 @@ export default function BookingModal({ isOpen, onClose, selectedCar, prefill }) 
       await submitBooking(payload);
       setSuccess(true);
       trackEvent('booking_submit', { car_name: selectedCar?.name || 'unspecified' });
-      trackAdsConversion(process.env.REACT_APP_GADS_CONVERSION_LABEL_BOOKING);
+      // Google Ads "book appointment" conversion: only after the request was really sent.
+      trackAdsConversion(process.env.REACT_APP_GADS_CONVERSION_LABEL_BOOKING, { value: 1.0, currency: 'USD' });
     } catch (err) {
       if (err.response) {
         setError(err.response.data?.message || 'Failed to send booking request. Please try again.');

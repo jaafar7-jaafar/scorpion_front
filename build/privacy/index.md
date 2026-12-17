@@ -18,7 +18,7 @@ We use booking information to check availability, confirm your rental, arrange d
 
 ## Analytics and third-party services
 
-This website may use Google Analytics to count page views and clicks on booking, phone, and WhatsApp buttons, which helps us understand how visitors find us. The service-area map is provided by Google Maps. WhatsApp conversations are handled by WhatsApp. These services process data under their own privacy policies.
+This website may use Google Analytics to count page views and clicks on booking, phone, and WhatsApp buttons, which helps us understand how visitors find us. We also use Google Ads conversion tracking, which uses cookies to tell us when a visitor who clicked one of our ads sends a booking request. The service-area map is provided by Google Maps. WhatsApp conversations are handled by WhatsApp. These services process data under their own privacy policies.
 
 ## Your choices
 

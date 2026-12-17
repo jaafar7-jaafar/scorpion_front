@@ -31,7 +31,7 @@ export default function PrivacyPage() {
           </section>
           <section>
             <h2>Analytics and third-party services</h2>
-            <p>This website may use Google Analytics to count page views and clicks on booking, phone, and WhatsApp buttons, which helps us understand how visitors find us. The service-area map is provided by Google Maps. WhatsApp conversations are handled by WhatsApp. These services process data under their own privacy policies.</p>
+            <p>This website may use Google Analytics to count page views and clicks on booking, phone, and WhatsApp buttons, which helps us understand how visitors find us. We also use Google Ads conversion tracking, which uses cookies to tell us when a visitor who clicked one of our ads sends a booking request. The service-area map is provided by Google Maps. WhatsApp conversations are handled by WhatsApp. These services process data under their own privacy policies.</p>
           </section>
           <section>
             <h2>Your choices</h2>
