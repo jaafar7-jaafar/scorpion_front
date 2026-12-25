@@ -6,6 +6,7 @@ import CarCard from '../components/CarCard';
 import ReviewsSection from '../components/ReviewsSection';
 import ServiceAreaSection from '../components/ServiceAreaSection';
 import CrewQuiz from '../components/CrewQuiz';
+import HeroScene from '../components/HeroScene';
 import Seo from '../components/Seo';
 import FaqList from '../components/FaqList';
 import CtaBand from '../components/CtaBand';
@@ -114,16 +115,9 @@ export default function HomePage({ onBookNow }) {
 
           <div className="relative">
             <div className="overflow-hidden rounded-[2rem] bg-sand-deep shadow-[0_30px_60px_-20px_rgba(1,45,29,0.35)]">
-              <img
-                src="/og-image.jpg"
-                alt="White golf cart available to rent in San Pedro"
-                width="1200"
-                height="630"
-                fetchPriority="high"
-                className="ken-burns aspect-[4/3] w-full object-cover lg:aspect-[5/4]"
-              />
+              <HeroScene className="block aspect-[4/3] w-full lg:aspect-[5/4]" />
             </div>
-            <div className="float-badge absolute -bottom-5 left-4 right-4 sm:left-6 sm:right-auto flex items-center gap-3 rounded-2xl border border-white/70 bg-white/90 p-3 pr-5 shadow-xl backdrop-blur-md">
+            <div className="float-badge absolute -top-5 left-4 right-4 sm:left-6 sm:right-auto flex items-center gap-3 rounded-2xl border border-white/70 bg-white/90 p-3 pr-5 shadow-xl backdrop-blur-md">
               <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sun text-primary"><DeliveryIcon /></span>
               <span className="text-sm leading-snug"><strong className="block text-primary">Delivered to your door</strong><span className="text-zinc-600">Hotels, resorts &amp; Airbnbs in San Pedro</span></span>
             </div>

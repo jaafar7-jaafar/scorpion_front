@@ -231,3 +231,24 @@ details > summary::-webkit-details-marker { display: none; }
 ::-webkit-scrollbar-track { background: #f1f4f5; }
 ::-webkit-scrollbar-thumb { background: #c1c8c2; border-radius: 9999px; }
 ::-webkit-scrollbar-thumb:hover { background: #717973; }
+
+/* ── Illustrated hero scene: colors follow Belize time of day ── */
+.hero-scene { --hs-sky-a: #bfe8ff; --hs-sky-b: #fdf1d6; --hs-sea-a: #7fd8d0; --hs-sea-b: #3fb6b0; --hs-sun: #ffd56b; }
+[data-daypart="morning"] .hero-scene { --hs-sky-a: #ffe3b8; --hs-sky-b: #fff6e2; --hs-sun: #ffc861; }
+[data-daypart="golden"] .hero-scene { --hs-sky-a: #ff9f6b; --hs-sky-b: #ffe0a8; --hs-sea-a: #f4b88c; --hs-sea-b: #d98a7a; --hs-sun: #ff7a3d; }
+[data-daypart="night"] .hero-scene { --hs-sky-a: #0c1d3a; --hs-sky-b: #2b3f73; --hs-sea-a: #27487a; --hs-sea-b: #14284d; --hs-sun: #f4f1d6; }
+.hero-scene .hs-sun { fill: var(--hs-sun); }
+.hero-scene .hs-sun-glow { fill: var(--hs-sun); opacity: .28; animation: hs-glow 5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+.hero-scene .hs-cloud-a { animation: hs-cloud 38s linear infinite alternate; }
+.hero-scene .hs-cloud-b { animation: hs-cloud 52s linear infinite alternate-reverse; }
+.hero-scene .hs-waves { animation: map-waves 4s ease-in-out infinite alternate; }
+.hero-scene .hs-boat { animation: map-boat 5s ease-in-out infinite alternate; transform-box: fill-box; }
+.hero-scene .hs-palm { transform-box: fill-box; transform-origin: bottom center; animation: palm-sway 4.5s ease-in-out infinite alternate; }
+.hero-scene .hs-cart { animation: hs-bob .45s ease-in-out infinite alternate; }
+.hero-scene .hs-wheel { transform-box: fill-box; transform-origin: center; animation: wheel-spin 1.6s linear infinite; }
+.hero-scene .hs-road { animation: hs-road 1.2s linear infinite; }
+@keyframes hs-glow { to { transform: scale(1.12); opacity: .38; } }
+@keyframes hs-cloud { to { transform: translateX(90px); } }
+@keyframes hs-bob { to { transform: translate(150px, 251.4px) scale(.6); } }
+@keyframes hs-road { to { transform: translateX(-52px); } }
+@media (prefers-reduced-motion: reduce) { .hero-scene * { animation: none !important; } }
